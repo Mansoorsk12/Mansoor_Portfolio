@@ -28,9 +28,6 @@ A modern, responsive developer portfolio showcasing my profile, technical skills
 
 ## 🚀 Getting Started
 
-### Prerequisites
-
-Install [Node.js](https://nodejs.org/) and npm.
 
 ### Installation
 
